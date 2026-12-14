@@ -3,11 +3,11 @@ import { PortfolioLayout } from "../components/PortfolioLayout";
 import styles from "../portfolio.module.css";
 import { portfolioMetadata } from "../seo";
 
-export const metadata = portfolioMetadata("Work — Pratik Mahalle", "Where Pratik Mahalle has worked: founder of InfrAudit, an AI security engineer for the cloud, plus developer relations, community, and cloud infrastructure roles at DrDroid, Keploy, and more.", "/work");
+export const metadata = portfolioMetadata("Work — Pratik Mahalle", "Where Pratik Mahalle has worked: InfrAudit, an AI security engineer for the cloud, plus developer relations, community, and cloud infrastructure roles at DrDroid, Keploy, and more.", "/work");
 
 const roles = [
   {
-    company: "InfrAudit", href: "https://infraudit.com", role: "Founder", when: "Now",
+    company: "InfrAudit", href: "https://infraudit.com", role: "Product & engineering", when: "Now",
     description: "An AI security engineer for your cloud. It finds vulnerabilities and misconfigurations across your infrastructure, tells you what to fix first, and gets your team ready for compliance audits.",
   },
   {

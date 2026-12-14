@@ -34,7 +34,7 @@ test("server-renders Pratik's portfolio and Trace launcher", async () => {
   for (const href of ["/", "/work", "/projects", "/community", "/articles", "/talks", "/after-hours", "/contact"]) {
     assert.match(html, new RegExp(`href="${href}"`));
   }
-  assert.match(html, /founder of <a href="https:\/\/infraudit.com"/);
+  assert.match(html, /I’m building <a href="https:\/\/infraudit.com"/);
   assert.match(html, /Ask Trace/);
   const mainNav = html.match(/<nav[^>]*aria-label="Main navigation"[\s\S]*?<\/nav>/)?.[0];
   assert.ok(mainNav);
